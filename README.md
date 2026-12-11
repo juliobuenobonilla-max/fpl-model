@@ -49,7 +49,7 @@ Your team ID is the number in the address of your Points page on the FPL website
 
 | Option | What it does |
 |---|---|
-| `--team-id 1234567` | Your FPL team |
+| `--team-id YOUR_ID` | Your FPL team |
 | `--ft 2` | Free transfers available (default 1) |
 | `--max-hits 1` | Extra transfers allowed at −4 each (default 1) |
 | `--horizon 6` | Gameweeks to plan over (default 5) |
