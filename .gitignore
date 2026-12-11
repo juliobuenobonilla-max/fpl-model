@@ -1,0 +1,7 @@
+.fpl_cache/
+projections.csv
+.venv/
+venv/
+__pycache__/
+.idea/
+.DS_Store
